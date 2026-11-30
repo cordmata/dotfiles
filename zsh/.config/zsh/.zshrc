@@ -32,6 +32,10 @@ fi
 
 zstyle ':completion:*' menu select
 
+autoload -Uz edit-command-line
+zle -N edit-command-line
+bindkey '^X^E' edit-command-line
+
 if [ -f "$ZDOTDIR/.zshrc.local.zsh" ]; then
   source "$ZDOTDIR/.zshrc.local.zsh"
 fi
