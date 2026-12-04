@@ -17,6 +17,8 @@ abbr dstop='docker stop $(docker ps -aq)'
 abbr gco="git switch"
 abbr gst="git status"
 abbr gfa="git fetch --all --prune --jobs=10"
+abbr gcm="git switch main"
+abbr gsm="git switch main"
 
 if ((${+aliases[run-help]})); then unalias run-help; fi
 autoload -Uz run-help
