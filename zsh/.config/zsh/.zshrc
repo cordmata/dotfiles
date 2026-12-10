@@ -38,14 +38,14 @@ autoload -Uz edit-command-line
 zle -N edit-command-line
 bindkey '^X^E' edit-command-line
 
-function update_theme() {
+function update_bat_theme() {
     if [[ "$(defaults read -g AppleInterfaceStyle 2>/dev/null)" = "Dark" ]]; then
         export BAT_THEME='Catppuccin Frappe'
     else
         export BAT_THEME='Catppuccin Latte'
     fi
 }
-function precmd() { update_theme }
+function precmd() { update_bat_theme }
 
 if [ -f "$ZDOTDIR/.zshrc.local.zsh" ]; then
   source "$ZDOTDIR/.zshrc.local.zsh"
