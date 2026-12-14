@@ -32,7 +32,10 @@ else
   compinit -C
 fi
 
-zstyle ':completion:*' menu select
+# 1. Case-insensitive matching (cd doc -> Documents)
+# 2. Partial word completion after separators (cd my_f -> my_folder)
+# 3. Substring matching anywhere in the name (cd cume -> Documents)
+zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*' menu select
 
 autoload -Uz edit-command-line
 zle -N edit-command-line
