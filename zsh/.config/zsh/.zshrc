@@ -1,5 +1,14 @@
 bindkey -e
 
+HISTSIZE=50000
+SAVEHIST=50000
+
+# Save commands immediately as they are typed
+setopt INC_APPEND_HISTORY
+
+# to see each other's commands in real time
+setopt SHARE_HISTORY
+
 alias ls="ls -G"
 alias cat="bat"
 alias vim="nvim"
