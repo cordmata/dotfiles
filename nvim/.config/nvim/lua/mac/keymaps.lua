@@ -29,7 +29,8 @@ nmap('<leader>tl', ':tablast<cr>')
 nmap('<leader>to', ':tabonly<cr>')
 
 -- filesystem browse
-nmap('<leader>-', ':Oil --preview<cr>')
+nmap('-', '<Plug>(nvim-dir-up)')
+nmap('_', ':e $PWD<cr>')
 
 -- quick search/replace
 nmap("<leader>//", function()
@@ -89,18 +90,6 @@ nmap('<leader>dh', vim.diagnostic.hide)
 
 -- json format
 nmap('<leader>jf', ':%!jq .<cr>')
-
--- project switcher
-nmap('<leader>p', function()
-    fzf.zoxide({
-        actions = {
-            enter = function(args)
-                fzf.actions.zoxide_cd(args, {})
-                vim.cmd("Oil --preview .")
-            end
-        }
-    })
-end)
 
 -- render Markdown with `glow`
 nmap('<leader>md', ':term glow %<cr>')

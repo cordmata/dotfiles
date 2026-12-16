@@ -10,7 +10,6 @@ vim.pack.add  {
     { src = 'https://github.com/tommcdo/vim-fubitive' },  -- git browse for Bitbucket
     { src = 'https://github.com/tpope/vim-rhubarb' },     -- git browse for Github
     { src = 'https://github.com/nvim-tree/nvim-web-devicons' },
-    { src = 'https://github.com/stevearc/oil.nvim' },
     { src = 'https://github.com/nvim-lualine/lualine.nvim' },
     { src = 'https://github.com/lewis6991/gitsigns.nvim' },
     { src = 'https://github.com/neovim/nvim-lspconfig' },
@@ -23,11 +22,6 @@ vim.pack.add  {
 }
 
 require("lualine").setup()
-require("oil").setup({
-    view_options = {
-        show_hidden = true,
-    }
-})
 
 require("catppuccin").setup({
     flavour = "auto",
