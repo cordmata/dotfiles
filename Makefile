@@ -1,5 +1,5 @@
 deps:
-	brew install stow neovim fzf fd ripgrep bat starship zoxide mise tree-sitter-cli
+	brew install stow neovim fzf fd ripgrep bat starship zoxide mise tree-sitter-cli lazygit
 
 install:
 	touch "${HOME}/.hushlogin"

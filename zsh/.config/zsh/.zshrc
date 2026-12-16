@@ -13,6 +13,7 @@ alias ls="ls -G"
 alias cat="bat"
 alias vim="nvim"
 alias cd="z"
+alias lg="lazygit"
 
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
