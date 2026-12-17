@@ -4,6 +4,7 @@ export ZSH_COMP_DIR="$HOME/.local/share/zsh/site-functions"
 fpath+=(
     "$ZSH_COMP_DIR"
     "$XDG_CONFIG_HOME/zsh/functions"
+    "$HOME/.docker/completions"
 )
 
 path+=(
